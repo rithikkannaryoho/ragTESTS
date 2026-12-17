@@ -1,0 +1,21 @@
+{
+  "policy.pdf": [
+    "employee",
+    "hr",
+    "manager"
+  ],
+  "scanned.pdf": [
+    "employee",
+    "hr",
+    "manager"
+  ],
+  "handbook.docx": [
+    "employee",
+    "hr",
+    "manager"
+  ],
+  "employees.xlsx": [
+    "hr",
+    "manager"
+  ]
+}

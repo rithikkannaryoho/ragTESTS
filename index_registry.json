@@ -1,0 +1,30 @@
+{
+  "employees.xlsx": {
+    "hash": "a1e5d0ec6fc9ab0d63ab0093edf4b8339233773edcaf6f52890d168b003ceaf7",
+    "file_name": "employees.xlsx",
+    "pages": 100,
+    "created": "2026-12-17",
+    "last_synced_at": "2026-12-17T18:50:06"
+  },
+  "handbook.docx": {
+    "hash": "75d990973baf862bde1849936f6d098a72e3efcdd9c9ae6af928371a6e355781",
+    "file_name": "handbook.docx",
+    "pages": 8,
+    "created": "2026-12-17",
+    "last_synced_at": "2026-12-17T18:50:07"
+  },
+  "policy.pdf": {
+    "hash": "eb0bd37a484358873337223dad8ea857ce05e5700addcd3dd60a6e91cbc9505c",
+    "file_name": "policy.pdf",
+    "pages": 3,
+    "created": "2026-12-17",
+    "last_synced_at": "2026-12-17T18:50:07"
+  },
+  "scanned.pdf": {
+    "hash": "0cbe3aca04b8849297a7b68cacacd561b3bf8d08c14e54d8978c95d443d5947d",
+    "file_name": "scanned.pdf",
+    "pages": 2,
+    "created": "2026-12-17",
+    "last_synced_at": "2026-12-17T18:50:07"
+  }
+}
