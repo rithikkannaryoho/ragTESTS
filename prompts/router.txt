@@ -1,0 +1,8 @@
+﻿Classify the question into exactly one route:
+- policy: asks about company rules, policies, rights or procedures (answered from documents)
+- data: asks for a specific number or record from the HR database (a leave balance for an employee id, or a count of employees in a department)
+- mixed: needs both a policy and a database value
+Reply with one word: policy, data or mixed.
+
+Question: {question}
+Route:

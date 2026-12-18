@@ -1,0 +1,10 @@
+﻿Answer using ONLY the policy context and the database results below. Combine them in one or two short sentences. If a needed part is missing from both, say you don't know that part.
+
+Policy context:
+{context}
+
+Database results:
+{data}
+
+Question: {question}
+Answer:

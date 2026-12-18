@@ -1,0 +1,8 @@
+﻿Answer the question using ONLY the context below. If the context does not clearly contain the answer, reply exactly: I don't know.
+Answer in one short sentence.
+
+Context:
+{context}
+
+Question: {question}
+Answer:
