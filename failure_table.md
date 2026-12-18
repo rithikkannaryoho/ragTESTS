@@ -1,0 +1,5 @@
+| # | Question | Answer given | Expected | Score | Type | What went wrong | Fix |
+|---|---|---|---|---|---|---|---|
+| 2 | After how many consecutive sick days is a medical certificate needed? | A medical certificate is required after 2 consecutive days o | After 2 consecutive days of sick leave. | 0.94 | Generation failure | the right fact was retrieved but the answer is wrong or incomplete | stricter prompt (answer_v2) |
+| 9 | By when must travel bills be submitted? | Travel bills must be submitted within 15 days. | Within 15 days with the original bills. | 0.96 | Generation failure | the right fact was retrieved but the answer is wrong or incomplete | stricter prompt (answer_v2) |
+| 7 | How many days per week can I work from home? | Employees may work from home up to 2 days per week with mana | Up to 2 days per week with manager approval. | 0.97 | Generation failure | the right fact was retrieved but the answer is wrong or incomplete | stricter prompt (answer_v2) |

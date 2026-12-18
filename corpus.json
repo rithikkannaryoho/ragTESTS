@@ -1,0 +1,42 @@
+[
+ {
+  "source": "leave_policy.pdf",
+  "page": 1,
+  "text": "Leave Policy. Casual leave: each employee gets 12 days of casual leave per calendar year, and it must be requested at least 2 days in advance. Sick leave: employees get 8 days of sick leave per year, and a medical certificate is required after 2 consecutive days of sick leave. Carry forward: up to 5 unused casual leave days can be carried forward to the next year. Sick leave cannot be carried forward and lapses on 31 December."
+ },
+ {
+  "source": "leave_policy.pdf",
+  "page": 2,
+  "text": "Family Leave. Maternity leave is 26 weeks of paid leave for the first two children and can start up to 4 weeks before the expected delivery date. Paternity leave is 10 days and must be taken within 3 months of the birth of the child. Bereavement leave is 5 days for the death of an immediate family member."
+ },
+ {
+  "source": "work_policy.pdf",
+  "page": 1,
+  "text": "Working Hours and Remote Work. Standard working hours are 9:30 AM to 6:00 PM, Monday to Friday, with a 45 minute lunch break. Core hours when everyone must be available are 11 AM to 4 PM. Employees may work from home up to 2 days per week with manager approval submitted through the HR portal at least one day in advance."
+ },
+ {
+  "source": "work_policy.pdf",
+  "page": 2,
+  "text": "Overtime and Salary. Overtime is paid at 1.5 times the hourly rate on normal days and at 2 times the hourly rate on public holidays, and it needs prior written approval from the department head. Salaries are credited on the last working day of every month, and salary slips are available in the HR portal on the first of the next month."
+ },
+ {
+  "source": "finance_policy.pdf",
+  "page": 1,
+  "text": "Expense Claims. Travel and meal expenses must be submitted within 15 days with the original bills. Approved reimbursements are paid with the next salary cycle. Economy class is allowed for flights under 6 hours. Hotel stays in metro cities are reimbursed up to 6,000 rupees per night."
+ },
+ {
+  "source": "finance_policy.pdf",
+  "page": 2,
+  "text": "Learning and Wellness. Each employee has an annual learning budget of 20,000 rupees for courses and certifications, claimed after the course is completed. A monthly gym reimbursement of 1,000 rupees is available with a receipt."
+ },
+ {
+  "source": "exit_policy.pdf",
+  "page": 1,
+  "text": "Resignation and Probation. The notice period for resignation is 60 days for confirmed employees and 30 days for employees on probation. Probation lasts 6 months with a performance review at 3 months. Leave cannot be used to shorten the notice period. The final settlement is paid within 45 days of the last working day."
+ },
+ {
+  "source": "security_policy.pdf",
+  "page": 1,
+  "text": "Security Rules. Passwords must be changed every 90 days and must have at least 12 characters. A lost or stolen laptop must be reported to the IT helpdesk within 24 hours so that it can be locked remotely. Customer data must never be copied to personal devices. All visitors must register at reception, wear a badge and be escorted at all times."
+ }
+]

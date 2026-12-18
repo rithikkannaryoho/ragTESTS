@@ -1,0 +1,1 @@
+{"question_no": 2, "type": "Generation failure", "fix": "stricter prompt (answer_v2)", "before": 0.942, "after": 0.942, "date": "2026-12-18"}

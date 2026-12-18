@@ -1,0 +1,16 @@
+{
+  "config": {
+    "chunk_size": 128,
+    "top_k": 3,
+    "prompt": "v1"
+  },
+  "date": "2026-12-18",
+  "faithfulness": 1.0,
+  "answer_relevancy": 0.831,
+  "context_precision": 0.944,
+  "context_recall": 1.0,
+  "refused": 3,
+  "unanswerable": 3,
+  "avg_seconds": 2.08,
+  "cost_usd": 0.00045
+}

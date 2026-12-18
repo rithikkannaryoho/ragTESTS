@@ -1,0 +1,11 @@
+You answer questions using ONLY the context below.
+Rules:
+- Copy numbers, names and units exactly as written in the context. Do not round, convert or guess.
+- If the context does not clearly contain the answer, reply exactly: I don't know.
+- Answer in one short sentence. Do not add information the question did not ask for.
+
+Context:
+{context}
+
+Question: {question}
+Answer:

@@ -1,0 +1,15 @@
+{"question": "How many casual leave days does an employee get per year?", "ground_truth": "12 days of casual leave per calendar year.", "source": "leave_policy.pdf", "page": 1, "key": "12 days of casual leave"}
+{"question": "After how many consecutive sick days is a medical certificate needed?", "ground_truth": "After 2 consecutive days of sick leave.", "source": "leave_policy.pdf", "page": 1, "key": "after 2 consecutive days"}
+{"question": "How many unused casual leave days can be carried forward?", "ground_truth": "Up to 5 unused casual leave days can be carried forward.", "source": "leave_policy.pdf", "page": 1, "key": "up to 5 unused casual leave days"}
+{"question": "How long can a new mother stay on paid leave?", "ground_truth": "26 weeks of paid leave for the first two children.", "source": "leave_policy.pdf", "page": 2, "key": "26 weeks of paid leave"}
+{"question": "How many days of paternity leave are given?", "ground_truth": "Paternity leave is 10 days.", "source": "leave_policy.pdf", "page": 2, "key": "Paternity leave is 10 days"}
+{"question": "What are the standard working hours?", "ground_truth": "9:30 AM to 6:00 PM, Monday to Friday.", "source": "work_policy.pdf", "page": 1, "key": "9:30 AM to 6:00 PM"}
+{"question": "How many days per week can I work from home?", "ground_truth": "Up to 2 days per week with manager approval.", "source": "work_policy.pdf", "page": 1, "key": "up to 2 days per week"}
+{"question": "What is the overtime rate on public holidays?", "ground_truth": "2 times the hourly rate.", "source": "work_policy.pdf", "page": 2, "key": "2 times the hourly rate on public holidays"}
+{"question": "By when must travel bills be submitted?", "ground_truth": "Within 15 days with the original bills.", "source": "finance_policy.pdf", "page": 1, "key": "within 15 days"}
+{"question": "How much is the yearly learning budget per employee?", "ground_truth": "20,000 rupees per year.", "source": "finance_policy.pdf", "page": 2, "key": "20,000 rupees"}
+{"question": "What is the notice period for a confirmed employee?", "ground_truth": "60 days for confirmed employees.", "source": "exit_policy.pdf", "page": 1, "key": "60 days for confirmed employees"}
+{"question": "How often must I change my password?", "ground_truth": "Every 90 days.", "source": "security_policy.pdf", "page": 1, "key": "every 90 days"}
+{"question": "Does the company provide a car allowance?", "ground_truth": "I don't know.", "source": "none", "page": null, "key": ""}
+{"question": "What is the sabbatical leave policy?", "ground_truth": "I don't know.", "source": "none", "page": null, "key": ""}
+{"question": "What is the CEO's salary?", "ground_truth": "I don't know.", "source": "none", "page": null, "key": ""}
